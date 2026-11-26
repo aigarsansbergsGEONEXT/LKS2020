@@ -1,7 +1,7 @@
 {
   "versija": "1.4.10",
   "datums": "2026-11-26",
-  "kas_jauns": "Jauns: rezultātā blakus AutoCAD ģeolokācijai tiek ierakstīta arī MicroStation koordinātu sistēma (LKS-2020) — MicroStation to redz arī piesaistītā atsaucē (reference). LĢIA moduļa jau pārrēķinātas datnes programma atpazīst un otrreiz nepārrēķina. Labots: kļūda ar ODA File Converter datnēs ar VZD līniju tipiem; spoguļotu aizpildījumu (HATCH) pārbaude.",
+  "kas_jauns": "Jauns: rezultātā blakus AutoCAD ģeolokācijai tiek ierakstīta arī MicroStation koordinātu sistēma (LKS-2020, EPSG:10306). LĢIA moduļa jau pārrēķinātas datnes programma atpazīst un otrreiz nepārrēķina. Labots: kļūda ar ODA File Converter datnēs ar VZD līniju tipiem; spoguļotu aizpildījumu (HATCH) pārbaude.",
   "faili": {
     "LKS2020_parrekins.exe": {
       "url": "https://github.com/aigarsansbergsGEONEXT/LKS2020/releases/download/v1.4.10/LKS2020_parrekins.exe",
@@ -15,5 +15,5 @@
     }
   },
   "minimala_versija": "",
-  "paraksts": "VZBI3VN2LVYZH5WV4XXYH3IYVI3AJNU5YYYYZCHP4DCPO6TRTUDDQ3FG4Y2DYFERYYW5S44BTZR53BYWFC3MBBWW6X3JXE5WAQ6JCBA"
+  "paraksts": "22FX76UHMCABS4EI4EEE56HX6NMZ7ITXFTK2EIGKDUTHIOHUPVMGNS3YQTT2E2S772YZCJ5ZRHPBGQGS7URIHW2ONJHG4WACVPEQEBA"
 }
