@@ -1,19 +1,19 @@
 {
-  "versija": "1.4.9",
-  "datums": "2026-10-17",
-  "kas_jauns": "Labots: DWG failos ar Civil 3D / AutoCAD Architecture vienību iestatījumiem (piem. topografija.lv ADTI planšetes) rezultātā mainījās zīmējuma vienības INSUNITS (metri → collas vai pēdas), lai gan koordinātas bija pareizas — tagad INSUNITS un AEC vienības paliek kā oriģinālā. Drošāka darbība ar AutoCAD bez Civil 3D / Architecture paplašinājumiem.",
+  "versija": "1.4.10",
+  "datums": "2026-11-26",
+  "kas_jauns": "Jauns: rezultātā blakus AutoCAD ģeolokācijai tiek ierakstīta arī MicroStation koordinātu sistēma (LKS-2020) — MicroStation to redz arī piesaistītā atsaucē (reference). LĢIA moduļa jau pārrēķinātas datnes programma atpazīst un otrreiz nepārrēķina. Labots: kļūda ar ODA File Converter datnēs ar VZD līniju tipiem; spoguļotu aizpildījumu (HATCH) pārbaude.",
   "faili": {
     "LKS2020_parrekins.exe": {
-      "url": "https://github.com/aigarsansbergsGEONEXT/LKS2020/releases/download/v1.4.9/LKS2020_parrekins.exe",
-      "sha256": "9f10360f4a83350aa9f2e5f3efdc91f977a0fb5526b06387161f6875a3cf3f3b",
-      "baiti": 35277760
+      "url": "https://github.com/aigarsansbergsGEONEXT/LKS2020/releases/download/v1.4.10/LKS2020_parrekins.exe",
+      "sha256": "1fba1870d117ce49da759ae574fc6628122e963fe3106d247b142e774b28aa67",
+      "baiti": 35285457
     },
     "LKS2020_cmd.exe": {
-      "url": "https://github.com/aigarsansbergsGEONEXT/LKS2020/releases/download/v1.4.9/LKS2020_cmd.exe",
-      "sha256": "b1efcf0399b9f5bae06c9598be5f89c629a544e4949d67fa0c85e0e72f166bf4",
-      "baiti": 35283698
+      "url": "https://github.com/aigarsansbergsGEONEXT/LKS2020/releases/download/v1.4.10/LKS2020_cmd.exe",
+      "sha256": "5ec0ba238b0e14316e965f38e55c96470be97f984243545da4967e6df4bce406",
+      "baiti": 35289535
     }
   },
   "minimala_versija": "",
-  "paraksts": "6B3GKCJZMR36MA2CZDTYOPSW3FEWSIQHGJHBY5CO7MWPSHKOTTAEDZYPR67VGWZHHH3LAZHXM2FYN5SCVDN526XM3W6TUFQELSJH6DA"
+  "paraksts": "VZBI3VN2LVYZH5WV4XXYH3IYVI3AJNU5YYYYZCHP4DCPO6TRTUDDQ3FG4Y2DYFERYYW5S44BTZR53BYWFC3MBBWW6X3JXE5WAQ6JCBA"
 }
